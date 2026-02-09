@@ -1,0 +1,36 @@
+body {
+  background-color: #8452bd;
+  color: #fdffff;
+  width: 500px;
+}
+.midasi {
+  margin-right: auto;
+  margin-left: auto;
+} 
+button {
+  padding: 5px 20px;
+  background-color: #000000;
+  color: #fdffff;
+  border-style: none;
+}
+input {
+  height: 20px;
+}
+table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 16px;
+      border: 1px solid #dfe2e5;
+    }
+
+    th {
+      font-weight: bold;
+      text-align: left;
+      border: 1px solid #dfe2e5;
+      padding: 6px 13px;
+    }
+
+    td {
+      border: 1px solid #dfe2e5;
+      padding: 6px 13px;
+    }
